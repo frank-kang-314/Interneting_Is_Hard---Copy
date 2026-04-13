@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Number Guessing Game</title>
+        <meta charset="UTF-8"/>
+        <link rel="stylesheet" href="styles.css">
+    </head>
+    <body>
+        <div class="page">
+            <header><h1>Number Guessing Game</h1></header>
+            <p>Try to guess a random number between 1-100 within 10 tries. Once you make your guess, 
+            the program will inform you about whether your guess is too high or too low, 
+            or if you guessed corectly.</p>
+            <div class="input-box">
+                <label for="guess" style="margin-right: 10px">Enter a guess:</label>
+                <input id="guess" name="guess" type="number" placeholder="Enter guess here..." required/>
+                <input type="submit" value="Submit guess" class="guess-submit"/>
+            </div>
+            <div class="results">
+                <div class="result-stats">
+                    <p class="previous-guesses">Previous guesses: </p>
+                    <p class="right-or-wrong"></p>
+                    <p class="high-or-low"></p>
+                </div>
+                <div class="reset">
+                </div>
+            </div>
+        </div>
+        <script src="script.js"></script>
+    </body>
+</html>

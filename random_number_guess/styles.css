@@ -1,0 +1,38 @@
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+}
+
+header {
+    margin-bottom: 20px;
+}
+
+.page {
+    width: 40vw;
+    padding-top: 20px;
+}
+
+.input-box {
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+    margin-top: 20px;
+}
+
+.guess-submit {
+    margin-left: 30px;
+}
+
+.results {
+    margin-top: 20px;
+}
+
+.reset {
+    margin-top: 20px;
+}
